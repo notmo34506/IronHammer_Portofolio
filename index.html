@@ -6,25 +6,20 @@
   <title>Fukas — Roblox Scripter </title>
   <meta name="description" content="Fukas — Roblox Scripter. Advanced systems, interactive UI, and stylized effects." />
   <style>
- :root{
-  --bg0:#0f0900;
-  --bg1:#1a1200;
-  --card:#241800cc;
-  --stroke:#8a6200;
-
-  --txt:#fff8dc;
-  --mut:#e7c96f;
-
-  --a:#ffd84d;
-  --b:#ffb700;
-  --c:#fff06b;
-
-  --ok:#ffd84d;
-
-  --shadow: 0 20px 60px rgba(0,0,0,.45);
-  --glow: 0 0 24px rgba(255,215,77,.45),
-          0 0 80px rgba(255,183,0,.25);
-}
+    :root{
+      --bg0:#050815;
+      --bg1:#070b1c;
+      --card:#0a1030cc;
+      --stroke:#1a2b6a;
+      --txt:#eaf0ff;
+      --mut:#a9b6e6;
+      --a:#63b3ff;
+      --b:#2a7bff;
+      --c:#8a7bff;
+      --ok:#6ef1c2;
+      --shadow: 0 20px 60px rgba(0,0,0,.45);
+      --glow: 0 0 24px rgba(255, 240, 107,.45), 0 0 80px rgba(255, 240, 107,.22);
+    }
 
     *{box-sizing:border-box}
     html,body{height:100%}
@@ -32,9 +27,9 @@
       margin:0;
       font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
       color:var(--txt);
-      background: radial-gradient(1200px 700px at 20% 10%, rgba(99,179,255,.18), transparent 55%),
-                  radial-gradient(900px 600px at 80% 30%, rgba(138,123,255,.14), transparent 58%),
-                  radial-gradient(1100px 700px at 50% 90%, rgba(42,123,255,.12), transparent 60%),
+      background: radial-gradient(1200px 700px at 20% 10%, rgba(255, 240, 107,.18), transparent 55%),
+                  radial-gradient(900px 600px at 80% 30%, rgba(255, 240, 107,.14), transparent 58%),
+                  radial-gradient(1100px 700px at 50% 90%, rgba(255, 240, 107,.12), transparent 60%),
                   linear-gradient(180deg, var(--bg0), var(--bg1) 55%, #030615);
       overflow-x:hidden;
     }
@@ -60,22 +55,22 @@
       position:absolute;
       width:520px; height:520px;
       border-radius:50%;
-      background: radial-gradient(circle at 30% 30%, rgba(99,179,255,.55), rgba(42,123,255,.18) 45%, rgba(0,0,0,0) 70%);
-      box-shadow: 0 0 70px rgba(99,179,255,.2);
+      background: radial-gradient(circle at 30% 30%, rgba(255, 240, 107,.55), rgba(255, 240, 107,.18) 45%, rgba(0,0,0,0) 70%);
+      box-shadow: 0 0 70px rgba(255, 240, 107,.2);
       opacity:.75;
       animation: float 12s ease-in-out infinite;
     }
     .orb.o2{
       width:680px; height:680px;
       left:auto; right:-140px; top:90px;
-      background: radial-gradient(circle at 50% 40%, rgba(138,123,255,.36), rgba(99,179,255,.14) 52%, rgba(0,0,0,0) 72%);
+      background: radial-gradient(circle at 50% 40%, rgba(255, 240, 107,.36), rgba(255, 240, 107,.14) 52%, rgba(0,0,0,0) 72%);
       animation-duration: 15s;
       opacity:.6;
     }
     .orb.o3{
       width:560px; height:560px;
       top:auto; bottom:-220px; left:10%;
-      background: radial-gradient(circle at 40% 35%, rgba(42,123,255,.32), rgba(99,179,255,.12) 55%, rgba(0,0,0,0) 75%);
+      background: radial-gradient(circle at 40% 35%, rgba(255, 240, 107,.32), rgba(255, 240, 107,.12) 55%, rgba(0,0,0,0) 75%);
       animation-duration: 18s;
       opacity:.55;
     }
@@ -88,8 +83,8 @@
       position:fixed; inset:0;
       pointer-events:none;
       background:
-        linear-gradient(to right, rgba(99,179,255,.08) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(99,179,255,.06) 1px, transparent 1px);
+        linear-gradient(to right, rgba(255, 240, 107,.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 240, 107,.06) 1px, transparent 1px);
       background-size: 64px 64px;
       mask-image: radial-gradient(circle at 30% 10%, rgba(0,0,0,1), rgba(0,0,0,0) 65%);
       opacity:.6;
@@ -124,9 +119,9 @@
     .logo{
       width:34px; height:34px;
       border-radius:12px;
-      background: radial-gradient(circle at 30% 30%, rgba(99,179,255,.9), rgba(42,123,255,.25) 55%, rgba(0,0,0,0) 75%),
-                  linear-gradient(135deg, rgba(99,179,255,.28), rgba(138,123,255,.12));
-      border: 1px solid rgba(99,179,255,.35);
+      background: radial-gradient(circle at 30% 30%, rgba(255, 240, 107,.9), rgba(255, 240, 107,.25) 55%, rgba(0,0,0,0) 75%),
+                  linear-gradient(135deg, rgba(255, 240, 107,.28), rgba(255, 240, 107,.12));
+      border: 1px solid rgba(255, 240, 107,.35);
       box-shadow: var(--glow);
       position:relative;
       overflow:hidden;
@@ -134,7 +129,7 @@
     .logo::after{
       content:"";
       position:absolute; inset:-40%;
-      background: conic-gradient(from 90deg, rgba(99,179,255,0), rgba(99,179,255,.9), rgba(138,123,255,.6), rgba(99,179,255,0));
+      background: conic-gradient(from 90deg, rgba(255, 240, 107,0), rgba(255, 240, 107,.9), rgba(255, 240, 107,.6), rgba(255, 240, 107,0));
       animation: spin 3.5s linear infinite;
       opacity:.35;
     }
@@ -159,21 +154,21 @@
     .chip::before{
       content:"";
       position:absolute; inset:-2px;
-      background: linear-gradient(90deg, rgba(99,179,255,0), rgba(99,179,255,.35), rgba(138,123,255,.25), rgba(99,179,255,0));
+      background: linear-gradient(90deg, rgba(255, 240, 107,0), rgba(255, 240, 107,.35), rgba(255, 240, 107,.25), rgba(255, 240, 107,0));
       transform:translateX(-60%);
       transition: transform .55s ease;
       opacity:.45;
       filter: blur(2px);
     }
-    .chip:hover{transform: translateY(-1px); box-shadow: var(--glow); border-color: rgba(99,179,255,.55); background: rgba(10,16,48,.75)}
+    .chip:hover{transform: translateY(-1px); box-shadow: var(--glow); border-color: rgba(255, 240, 107,.55); background: rgba(10,16,48,.75)}
     .chip:hover::before{transform:translateX(60%)}
 
     .cta{
       padding:10px 14px;
       border-radius:999px;
-      border:1px solid rgba(99,179,255,.45);
-      background: linear-gradient(135deg, rgba(42,123,255,.25), rgba(99,179,255,.12));
-      box-shadow: 0 0 24px rgba(99,179,255,.18);
+      border:1px solid rgba(255, 240, 107,.45);
+      background: linear-gradient(135deg, rgba(255, 240, 107,.25), rgba(255, 240, 107,.12));
+      box-shadow: 0 0 24px rgba(255, 240, 107,.18);
       color: var(--txt);
       font-size:12px;
       font-weight:700;
@@ -184,12 +179,12 @@
     .cta::after{
       content:"";
       position:absolute; inset:-30%;
-      background: conic-gradient(from 120deg, rgba(99,179,255,0), rgba(99,179,255,.55), rgba(138,123,255,.45), rgba(99,179,255,0));
+      background: conic-gradient(from 120deg, rgba(255, 240, 107,0), rgba(255, 240, 107,.55), rgba(255, 240, 107,.45), rgba(255, 240, 107,0));
       opacity:.35;
       animation: spin 4.2s linear infinite;
       filter: blur(6px);
     }
-    .cta:hover{transform: translateY(-1px) scale(1.02); box-shadow: 0 0 28px rgba(99,179,255,.28), 0 0 90px rgba(42,123,255,.18); border-color: rgba(99,179,255,.65)}
+    .cta:hover{transform: translateY(-1px) scale(1.02); box-shadow: 0 0 28px rgba(255, 240, 107,.28), 0 0 90px rgba(255, 240, 107,.18); border-color: rgba(255, 240, 107,.65)}
 
     main{max-width:1120px; margin:0 auto; padding: 22px 20px 90px}
 
@@ -214,9 +209,9 @@
       content:"";
       position:absolute;
       inset:-2px;
-      background: radial-gradient(600px 220px at 20% 10%, rgba(255, 240, 107, 0.35), transparent 60%),
-                  radial-gradient(600px 240px at 70% 30%, rgba(255, 240, 107, 0.35), transparent 65%),
-                  linear-gradient(90deg, rgba(99,179,255,.1), rgba(255, 240, 107, 0.35));
+      background: radial-gradient(600px 220px at 20% 10%, rgba(255, 240, 107,.35), transparent 60%),
+                  radial-gradient(600px 240px at 70% 30%, rgba(255, 240, 107,.22), transparent 65%),
+                  linear-gradient(90deg, rgba(255, 240, 107,.1), rgba(255, 240, 107,0));
       opacity:.9;
       z-index:0;
       filter: blur(0px);
@@ -235,8 +230,8 @@
       gap:10px;
       padding: 8px 12px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 240, 107, 0.35);
-      background: rgba(255, 240, 107, 0.35);
+      border: 1px solid rgba(255, 240, 107,.35);
+      background: rgba(5,8,21,.55);
       color: var(--mut);
       font-size: 12px;
       width: fit-content;
@@ -249,9 +244,9 @@
       animation: pulse 1.5s ease-out infinite;
     }
     @keyframes pulse{
-      0%{box-shadow: 0 0 0 0 rgba(255, 240, 107, 0.35)}
-      70%{box-shadow: 0 0 0 14px rgba(255, 240, 107, 0.35)}
-      100%{box-shadow: 0 0 0 0 rgba(255, 240, 107, 0.35)}
+      0%{box-shadow: 0 0 0 0 rgba(110,241,194,.35)}
+      70%{box-shadow: 0 0 0 14px rgba(110,241,194,0)}
+      100%{box-shadow: 0 0 0 0 rgba(110,241,194,0)}
     }
 
     .headline h2{
@@ -261,7 +256,7 @@
       letter-spacing: -0.6px;
     }
     .grad{
-      background: linear-gradient(90deg, var(--txt), rgba(255, 240, 107, 0.35), rgba(255, 240, 107, 0.35));
+      background: linear-gradient(90deg, var(--txt), rgba(255, 240, 107,.9), rgba(255, 240, 107,.9));
       -webkit-background-clip:text;
       background-clip:text;
       color:transparent;
@@ -284,9 +279,9 @@
       font-size: 13px;
       letter-spacing:.2px;
       color: var(--txt);
-      background: linear-gradient(135deg, rgba(255, 240, 107, 0.35), rgba(255, 240, 107, 0.35));
-      border: 1px solid rgba(255, 240, 107, 0.35);
-      box-shadow: 0 0 24px rgba(255, 240, 107, 0.35);
+      background: linear-gradient(135deg, rgba(255, 240, 107,.40), rgba(255, 240, 107,.14));
+      border: 1px solid rgba(255, 240, 107,.45);
+      box-shadow: 0 0 24px rgba(255, 240, 107,.18);
       transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
       position:relative;
       overflow:hidden;
@@ -294,12 +289,12 @@
     .btn::before{
       content:"";
       position:absolute; inset:-60% -30%;
-      background: conic-gradient(from 90deg, rgba(255, 240, 107, 0.35), rgba(255, 240, 107, 0.35), rgba(255, 240, 107, 0.35), rgba(99,179,255,0));
+      background: conic-gradient(from 90deg, rgba(255, 240, 107,0), rgba(255, 240, 107,.55), rgba(255, 240, 107,.4), rgba(255, 240, 107,0));
       opacity:.35;
       animation: spin 5.4s linear infinite;
       filter: blur(10px);
     }
-    .btn:hover{transform: translateY(-2px); box-shadow: 0 0 28px rgba(99,179,255,.28), 0 0 100px rgba(42,123,255,.16); border-color: rgba(99,179,255,.65)}
+    .btn:hover{transform: translateY(-2px); box-shadow: 0 0 28px rgba(255, 240, 107,.28), 0 0 100px rgba(255, 240, 107,.16); border-color: rgba(255, 240, 107,.65)}
 
     .btn.secondary{
       background: rgba(10,16,48,.55);
@@ -320,7 +315,7 @@
     }
     .scan{
       position:absolute; inset:-30% -30%;
-      background: linear-gradient(90deg, transparent, rgba(255, 240, 107, 0.35), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 240, 107,.18), transparent);
       transform: translateX(-60%) rotate(12deg);
       filter: blur(2px);
       opacity:.8;
@@ -345,8 +340,8 @@
     .mini::after{
       content:"";
       position:absolute; inset:-2px;
-      background: radial-gradient(420px 130px at 20% 20%, rgba(99,179,255,.22), transparent 65%),
-                  radial-gradient(360px 120px at 80% 40%, rgba(138,123,255,.16), transparent 70%);
+      background: radial-gradient(420px 130px at 20% 20%, rgba(255, 240, 107,.22), transparent 65%),
+                  radial-gradient(360px 120px at 80% 40%, rgba(255, 240, 107,.16), transparent 70%);
       opacity:.85;
       pointer-events:none;
       transform: translate3d(0,0,0);
@@ -384,7 +379,7 @@
       transform: translateZ(0);
       transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
     }
-    .card:hover{transform: translateY(-3px); box-shadow: var(--glow); border-color: rgba(99,179,255,.6)}
+    .card:hover{transform: translateY(-3px); box-shadow: var(--glow); border-color: rgba(255, 240, 107,.6)}
 
     .cardTop{
       padding: 16px 16px 10px;
@@ -411,8 +406,8 @@
     .dot{
       width:8px; height:8px;
       border-radius: 999px;
-      background: rgba(99,179,255,.95);
-      box-shadow: 0 0 14px rgba(99,179,255,.5);
+      background: rgba(255, 240, 107,.95);
+      box-shadow: 0 0 14px rgba(255, 240, 107,.5);
     }
     .card h4{
       margin: 0;
@@ -440,8 +435,8 @@
 
     .shine{
       position:absolute; inset:-2px;
-      background: radial-gradient(700px 220px at 20% 10%, rgba(99,179,255,.18), transparent 60%),
-                  radial-gradient(520px 220px at 85% 40%, rgba(138,123,255,.13), transparent 62%);
+      background: radial-gradient(700px 220px at 20% 10%, rgba(255, 240, 107,.18), transparent 60%),
+                  radial-gradient(520px 220px at 85% 40%, rgba(255, 240, 107,.13), transparent 62%);
       opacity:.9;
       pointer-events:none;
       transition: opacity .25s ease;
@@ -482,7 +477,7 @@
       content:"";
       position:absolute;
       inset:-2px;
-      background: linear-gradient(90deg, rgba(99,179,255,0), rgba(99,179,255,.28), rgba(138,123,255,.18), rgba(99,179,255,0));
+      background: linear-gradient(90deg, rgba(255, 240, 107,0), rgba(255, 240, 107,.28), rgba(255, 240, 107,.18), rgba(255, 240, 107,0));
       transform: translateX(-70%);
       animation: sweep 4.6s ease-in-out infinite;
       opacity:.6;
@@ -524,7 +519,7 @@
 
     .line{
       height:1px;
-      background: linear-gradient(90deg, transparent, rgba(99,179,255,.35), rgba(138,123,255,.22), transparent);
+      background: linear-gradient(90deg, transparent, rgba(255, 240, 107,.35), rgba(255, 240, 107,.22), transparent);
       margin: 12px 0;
       opacity:.85;
     }
@@ -984,8 +979,8 @@
 
         const r = p.r * (0.85 + tw*0.7)
         const g = ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,r*8)
-        g.addColorStop(0, `rgba(99,179,255,${0.22*p.a})`)
-        g.addColorStop(0.25, `rgba(42,123,255,${0.16*p.a})`)
+        g.addColorStop(0, `rgba(255, 240, 107,${0.22*p.a})`)
+        g.addColorStop(0.25, `rgba(255, 240, 107,${0.16*p.a})`)
         g.addColorStop(1, 'rgba(0,0,0,0)')
         ctx.fillStyle = g
         ctx.beginPath()
@@ -1007,7 +1002,7 @@
           const d = Math.hypot(dx,dy)
           if (d < 140*dpr){
             const alpha = (1 - d/(140*dpr))*0.06
-            ctx.strokeStyle = `rgba(99,179,255,${alpha})`
+            ctx.strokeStyle = `rgba(255, 240, 107,${alpha})`
             ctx.lineWidth = 1*dpr
             ctx.beginPath()
             ctx.moveTo(a.x,a.y)
